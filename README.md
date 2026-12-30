@@ -1,5 +1,7 @@
 # decision-vision-bench
 
+![A fox, a rabbit and a bear in different glasses judge a painting of a pear from a bench](https://raw.githubusercontent.com/ai-ecoverse/decision-vision-bench/main/docs/hero.webp)
+
 Three browser decision models on one mixed set of image (and some text) questions. Each model gets every item in its
 own native request format. The models come from three sibling projects: [kev.js](https://github.com/ai-ecoverse/kev.js),
 [cua-s1.js](https://github.com/ai-ecoverse/cua-s1.js) and [jev-omni.js](https://github.com/ai-ecoverse/jev-omni.js).
